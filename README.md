@@ -8,7 +8,7 @@
 ![PDF Tools](https://img.shields.io/badge/Tools-PDF2DOCX-orange?style=for-the-badge)
 ![Privacy](https://img.shields.io/badge/Privacy-100%25-green?style=for-the-badge&logo=lock)
 
-> **Status:** 🟢 Operational
+> **Current Status:** ⚪ Archived (Source Code Only)
 > **Processing Speed:** < 3s per MB
 
 ## ⚡ The Mission
